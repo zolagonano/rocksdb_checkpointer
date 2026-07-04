@@ -1,0 +1,15 @@
+[package]
+name = "rocksdb_checkpointer"
+authors = ["Zola Gonano <zolagonano@protonmail.com>"]
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rocksdb = "0.24.0"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
